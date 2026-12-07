@@ -114,23 +114,37 @@
         scroll_layer {
             label = "SCROLL";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans     &trans
-&trans  &trans  &trans  &trans  &name   &trans                  &trans  &trans  &trans  &trans  &mag_pipe  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans     &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans         &trans         &trans         &trans         &trans     &trans
+&trans  &trans  &trans  &trans  &name   &trans                  &trans         &trans         &kp LA(SPACE)  &trans         &mag_pipe  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &kp LC(LS(H))  &kp LC(LS(J))  &kp LC(LS(K))  &kp LC(LS(L))  &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans         &trans         &trans         &trans     &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                                                      &trans     &trans
             >;
         };
 
         snipe_layer {
             label = "SNIPE";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans                  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans         &trans         &trans         &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &trans         &trans         &trans         &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans                  &kp LC(LA(H))  &kp LC(LA(J))  &kp LC(LA(K))  &kp LC(LA(L))  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans         &trans         &trans         &trans         &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                                                      &trans  &trans
             >;
+        };
+    };
+
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        virt-desk-swap {
+            if-layers = <2 4>;
+            then-layer = <5>;
+        };
+
+        vitt-desk-win-move {
+            if-layers = <3 2>;
+            then-layer = <6>;
         };
     };
 };
