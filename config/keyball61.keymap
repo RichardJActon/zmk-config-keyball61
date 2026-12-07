@@ -96,11 +96,11 @@
         mouse_layer {
             label = "MOUSE";
             bindings = <
-&trans        &trans         &trans    &trans   &trans     &trans                  &trans         &trans     &trans     &trans     &trans  &trans
-&trans        &kp PAGE_DOWN  &kp HOME  &kp END  &kp PG_UP  &trans                  &trans         &trans     &trans     &trans     &trans  &trans
-&kp CAPSLOCK  &kp LEFT       &kp DOWN  &kp UP   &kp RIGHT  &trans                  &kp PAGE_UP    &mkp LCLK  &mkp MCLK  &mkp RCLK  &trans  &trans
-&trans        &trans         &trans    &trans   &trans     &trans  &trans  &trans  &kp PAGE_DOWN  &trans     &trans     &trans     &trans  &trans
-&trans        &trans         &trans    &trans   &trans     &trans  &trans  &trans  &kp DEL                                         &trans  &trans
+&trans        &trans         &trans    &trans   &trans     &trans                  &trans         &trans          &trans     &trans           &trans  &trans
+&trans        &kp PAGE_DOWN  &kp HOME  &kp END  &kp PG_UP  &trans                  &trans         &msc SCRL_LEFT  &trans     &msc SCRL_RIGHT  &trans  &trans
+&kp CAPSLOCK  &kp LEFT       &kp DOWN  &kp UP   &kp RIGHT  &trans                  &kp PAGE_UP    &mkp LCLK       &mkp MCLK  &mkp RCLK        &trans  &trans
+&trans        &trans         &trans    &trans   &trans     &trans  &trans  &trans  &kp PAGE_DOWN  &msc SCRL_DOWN  &trans     &msc SCRL_UP     &trans  &trans
+&trans        &trans         &trans    &trans   &trans     &trans  &trans  &trans  &kp DEL                                                    &trans  &trans
             >;
         };
 
